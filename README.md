@@ -17,6 +17,6 @@ Soy Ingeniero de Software, especializado en tecnologias web como Javascript, Rea
 ## 📊 GitHub Stats
 
 ![Oscar's GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=oigomezz&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&theme=dark#gh-dark-mode-only)
-![Oscar's GitHub stats-Light](https://github-readme-stats.vercel.app/api?username=oigomezz&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&theme=default#gh-light-mode-only)
 ![Top Langs-Dark](https://github-readme-stats.vercel.app/api/top-langs?username=oigomezz&layout=donut&langs_count=7&show_icons=true&size_weight=0.5&count_weight=0.5&theme=dark#gh-dark-mode-only)
-![Top Langs-Light](https://github-readme-stats.vercel.app/api/top-langs?username=oigomezz&layout=donut&langs_count=7&show_icons=true&size_weight=0.5&count_weight=0.5&theme=default#gh-light-mode-only)
+
+[![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/oigomezz/)
